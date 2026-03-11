@@ -28,7 +28,7 @@ class ZartashiaNaz:
         self.languages   = ["Python", "JavaScript", "HTML", "CSS"]
         self.frameworks  = ["React", "FastAPI", "Node.js"]
         self.ml_stack    = ["Scikit-learn", "Pandas", "NumPy", "TensorFlow"]
-        self.databases   = ["MongoDB", "MySQL"]
+        self.databases   = ["MongoDB", "MySQL", "Firebase"]
         self.passion     = "Building intelligent, user-focused applications"
 
     def say_hi(self):
@@ -61,6 +61,7 @@ me.say_hi()
 ### 🗄️ Databases & Tools
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 
@@ -79,6 +80,7 @@ me.say_hi()
 | [🏦 Banking System](https://github.com/zartashia-naz/banking-system) | Feature-rich banking simulation system | Python |
 | [📦 Inventory System](https://github.com/zartashia-naz/Inventory-System-with-GUI) | GUI-based inventory management system | Python, Tkinter |
 | [⚡ Power Analysis System](https://github.com/zartashia-naz/Analysis-Systems) | Predictive maintenance alert system for equipment monitoring | Python, ML |
+| [🏨 Hostel Management System](https://github.com/zartashia-naz) | Smart hostel management with RFID-based check-in/check-out and real-time data sync | Python, Firebase, RFID |
 
 </div>
 
